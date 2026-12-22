@@ -1,0 +1,55 @@
+# iDevice Legacy Kit (All-in-One Toolkit)
+
+A unified macOS Terminal launcher and automated installer that brings together the top legacy iOS downgrade, backporting, and jailbreak utilities into a single menu—complete with built-in startup auto-updates and one-click tool updates.
+
+- Supported on **macOS** (Intel & Apple Silicon)
+- Does **not** bundle Apple IPSWs or closed-source binaries—everything is fetched directly from official developer sources
+
+## Included Tools
+
+| Tool | Target Devices | Primary Purpose |
+| :--- | :--- | :--- |
+| **[LukeZGD Legacy iOS Kit](https://github.com/LukeZGD/Legacy-iOS-Kit)** | 32-bit & A7–A11 | OTA downgrades, SHSH restores, `powdersn0w`, SSH ramdisks, jailbreaking |
+| **[Olsro Legacy iOS Kit](https://github.com/Olsro/Legacy-iOS-Kit)** | Primarily 32-bit | Custom A5/A6 recipes, `olsn0w` restores, integrated Hacktiv8 |
+| **[Skeuse Manager](https://github.com/KiwiOnGit/SkeuseManager)** | A9 (iPhone SE) | Hybrid iOS 6.1.4 backport (iOS 10.2.1 kernel + iOS 6 userland) |
+| **[turdus merula](https://sep.lol)** | A9 – A10X | Native SEP-exploited downgrades (tethered or untethered with blobs) |
+| **[Semaphorin](https://github.com/LukeZGD/Semaphorin)** | A7 – A11 | SEP-less tethered downgrades and dual-booting (iOS 7–12) |
+| **[LeetDown](https://github.com/rA9stuff/LeetDown)** *(Experimental)* | A6 & A7 | Archived macOS GUI for signed OTA downgrades (fetched on demand) |
+
+## Installation & Setup
+
+1. Clone this repository (required for automatic startup menu updates) and enter the folder:
+   ```bash
+   git clone https://github.com/Ne0nRa1d/iDevice-Legacy-Kit
+   cd iDevice-Legacy-Kit
+   ```
+2. Run the setup script to automatically clone the core open-source tools and create your `shared_ipsw` directory:
+   ```bash
+   chmod +x setup.sh setup-experimental.sh launcher.sh
+   ./setup.sh
+   ```
+3. *(Optional)* Download **turdus merula** from [sep.lol](https://sep.lol) and place the `turdus_merula` folder inside the main directory.
+
+## Usage
+
+Run the unified launcher from Terminal:
+```bash
+./launcher.sh
+```
+- **Auto-Updates:** Checks for menu updates automatically on launch, and includes **Option 7 (`Update Menu & All Tools`)** to update all cloned repositories in one pass.
+- **Experimental Tools:** Select **Option 6** to fetch and launch archived tools like LeetDown on demand.
+
+## Credits & Licensing
+
+All credit for the underlying exploits, ramdisks, and downgrade utilities goes to their respective creators:
+- **LukeZGD** – Legacy iOS Kit & Semaphorin fork
+- **Olsro** – Legacy iOS Kit fork
+- **KiwiOnGit** – Skeuse Manager
+- **sep.lol team** – turdus merula
+- **rA9stuff** – LeetDown
+
+This launcher and setup script collection is licensed under **GPL-3.0** to remain compatible with upstream open-source tools.
+
+---
+
+*(Vibecoded with Google Gemini)*
